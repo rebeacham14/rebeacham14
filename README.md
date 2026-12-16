@@ -21,7 +21,6 @@ I'm a recent **Cal Poly Pomona CIS graduate** building clean, user-focused softw
 ---
 
 ### 📫 Let's Connect
-* **LinkedIn:** [Add your LinkedIn URL]
-* **Email:** [Add your email address]
-* **Instagram:** [Add your Instagram URL]
+* **LinkedIn:** (https://www.linkedin.com/in/ryanbeacham/)
+* **Instagram:** (https://www.instagram.com/tooplaced/)
 * **Discord:** `ryan.b140`
