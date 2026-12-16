@@ -1,6 +1,6 @@
 # Hey, I'm Ryan 👋
 
-**Full-Stack & Unity Developer | Coding Instructor | Music Producer**
+**Full-Stack & Unity Developer | Coding Instructor | Lyricist**
 
 I'm a recent **Cal Poly Pomona CIS graduate** building clean, user-focused software where creativity meets code. Whether I'm architecting web apps for startups, teaching kids how to code, or producing my debut hip-hop/R&B album, I love turning ideas into reality.
 
